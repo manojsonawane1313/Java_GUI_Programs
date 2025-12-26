@@ -1,0 +1,73 @@
+event 
+
+event are classified in two categories 
+
+1. Foreground (fg) Events
+Foreground events typically refer to events that happen when a user interacts directly with a webpage or application. These include:
+
+Click: When a user clicks on a button or link.
+
+Keydown/Keyup: When a user presses or releases a key on the keyboard.
+
+Focus: When an input field or other focusable element becomes active (focused).
+
+Touchstart/Touchend: When a user interacts with a touchscreen.
+
+2. Background (bg) Events
+those event that require thte interaction of end user are known as backgound event. These might include:
+
+SetTimeout/SetInterval: Events triggered by timers that run in the background.
+
+Web Workers: Events that occur in a separate background thread (e.g., processing data without blocking the main UI thread)
+
+
+
+event handling
+event is a signal to the program that something has happened.
+
+event handling is a machenism to that controls the event and decide what should happed if an event occurs. This mechanism have the code which is known as event handler that is executed when an event occus.
+
+
+event listning:
+In Java, event listeners are objects that are used to handle events. An event in this context typically refers to user actions like clicking a button, typing in a text field, or other actions that can trigger a response from the application.
+
+different
+ Event listening refers to the process of "listening" or waiting for specific events to occur. This involves registering an event listener object with a component that generates events (the event source).
+
+Event handling refers to the actual process of responding to an event after it has been triggered. This happens when the event listener's method (e.g., actionPerformed) is called.
+
+
+listeners:
+1= action listner
+2= item listner
+3= windows listner
+4= key listner
+5= mouse listner
+6= adjustment listener
+
+
+packeges: 
+a package is a mechanism used to organize classes, 
+
+ a packages is used to group related classes. packages  help in avoidiing name confilcts
+
+types of packages:
+1 build in packages
+      These are packages that come with the Java Standard Library (JSL) and are available for use out-of-the-box. They provide a wide range of functionalities, such as data structures, input/output handling, networking, and more.
+ex: java.lang
+    java.util
+    java.sql
+    javax.swing
+
+2 user defined packages
+       These are packages created by the developer to organize the classes, interfaces, and sub-packages in a specific project. User-defined packages help in managing the code structure, avoiding naming conflicts, and making the codebase more maintainable.
+
+user defined packages put class file inside imported packages
+there must be use -d
+ex javac -d xyz.java
+
+
+
+Hashing:
+Hashing in Java is a process of converting data, typically a string or an object, into a fixed-size integer (the hash code) using a hash function. This hash code is used to index data in a hash table, which allows for fast data retrieval.
+
